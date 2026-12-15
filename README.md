@@ -1,6 +1,6 @@
 # 🛡️ Sentinela Digital
 
-![Status](https://img.shields.io/badge/Finalizado-green)
+![Status](https://img.shields.io/badge/Status-greyFinalizado-green)
 ![Docker](https://img.shields.io/badge/Docker-Containers-blue)
 ![Uptime Kuma](https://img.shields.io/badge/Uptime%20Kuma-Monitoramento-success)
 ![Telegram](https://img.shields.io/badge/Telegram-Alertas-informational)
